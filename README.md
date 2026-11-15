@@ -30,6 +30,7 @@ Repo này là **kho tài sản tổng của Vibe AI Labs**: hồ sơ năng lực
   - [Tầm nhìn, sứ mệnh, giá trị cốt lõi](#tầm-nhìn-sứ-mệnh-giá-trị-cốt-lõi)
   - [Sáu điểm khác biệt](#sáu-điểm-khác-biệt)
   - [Ba năng lực, 19 nhóm dịch vụ](#ba-năng-lực-19-nhóm-dịch-vụ)
+  - [Hai gói dịch vụ](#hai-gói-dịch-vụ)
   - [Công nghệ và nền tảng](#công-nghệ-và-nền-tảng)
   - [Cách chúng tôi làm việc](#cách-chúng-tôi-làm-việc)
   - [Khách hàng mục tiêu](#khách-hàng-mục-tiêu)
@@ -154,6 +155,24 @@ Kết hợp định hướng nghệ thuật, sản xuất truyền thống và A
 | 03 | Minh họa & nghệ thuật thị giác |
 | 04 | Nhiếp ảnh & sản xuất video |
 | 05 | Sáng tạo & sản xuất bằng AI tạo sinh |
+
+## Hai gói dịch vụ
+
+Mỗi gói kết hợp Marketing, Trí tuệ nhân tạo (AI) và Sáng tạo thành một hệ thống, thay vì chọn lẻ từng dịch vụ. Chọn theo giai đoạn của doanh nghiệp. Chi phí được báo theo phạm vi của từng doanh nghiệp; bước đầu tiên là một buổi trao đổi để xác định gói phù hợp.
+
+| | **01 · Khởi động** | **02 · Tăng tốc** |
+|---|---|---|
+| Dành cho | Doanh nghiệp mới bắt đầu | Doanh nghiệp đã hoạt động, muốn nâng cao hiệu quả |
+| Mục tiêu | Có thương hiệu, kênh bán và công cụ cơ bản để tìm khách và đo lường | Giảm việc thủ công, tăng chuyển đổi và mở rộng quy mô |
+| Trọng tâm | Audit → Build | Automate → Grow |
+| Hình thức | Theo dự án | Theo dự án, sau đó hợp tác định kỳ |
+| Marketing số | Định vị, landing page, kênh mạng xã hội, đo lường | Quảng cáo hiệu suất, CRO, SEO và tìm kiếm bằng AI, CRM |
+| AI & Tự động hóa | Chatbot trả lời khách, tự động hóa tác vụ đơn giản | AI Agent, chatbot RAG, tự động hóa bán hàng và báo cáo |
+| Thiết kế & Sáng tạo | Logo, nhận diện cơ bản, template, ảnh sản phẩm bằng AI | Key visual, video, nội dung số lượng lớn bằng AI tạo sinh |
+| Bàn giao | Logo và bộ nhận diện, landing page đang chạy, chatbot và quy trình tự động, lịch nội dung tháng đầu, tài liệu hướng dẫn | Báo cáo hiện trạng và lộ trình, AI Agent và quy trình tự động, bảng điều khiển báo cáo, key visual và thư viện nội dung, tài liệu vận hành, đào tạo |
+| Chỉ số theo dõi | Lưu lượng truy cập, số khách hàng tiềm năng, tỷ lệ chuyển đổi landing page, thời gian phản hồi khách | CPL, tỷ lệ chuyển đổi, ROAS, thời gian tiết kiệm, tỷ lệ tự động hóa, sản lượng nội dung |
+
+Phạm vi đầy đủ của từng gói: Hồ sơ năng lực (3 trang "Gói dịch vụ"), One Pager (trang 2), [website](https://vibe-ai-labs.vibeailabs.workers.dev/dich-vu#goi-dich-vu) và ba poster trong [`04_Services/`](04_Services).
 
 ## Công nghệ và nền tảng
 
@@ -305,7 +324,7 @@ VIBE AI LABS/
 │   └── 02_Designer-Kit/        Kit cho team design làm poster
 ├── 03_Decks/
 │   └── 01_Community-Events/    Deck Community & Events + Outreach Kit
-├── 04_Services/                Ấn phẩm giới thiệu 3 nhóm dịch vụ
+├── 04_Services/                Poster 3 nhóm dịch vụ và 2 gói dịch vụ
 ├── 05_Social-Covers/           Logo và ảnh bìa group Facebook
 ├── 06_AI-Tools/                AI agent & skill nội bộ
 │   ├── 01_AI-Agents/
@@ -321,8 +340,8 @@ VIBE AI LABS/
 
 | File | Mô tả |
 |---|---|
-| `Vibe_AI_Labs_Company_Profile_VI.pdf` · `_EN.pdf` · `_ZH.pdf` | Hồ sơ năng lực 45 trang, A4 ngang — nguồn của phần A ở trên |
-| `Vibe_AI_Labs_One_Pager_VI.pdf` · `_EN.pdf` · `_ZH.pdf` | Bản giới thiệu một trang |
+| `Vibe_AI_Labs_Company_Profile_VI.pdf` · `_EN.pdf` · `_ZH.pdf` | Hồ sơ năng lực 48 trang, A4 ngang (gồm 3 trang "Gói dịch vụ") — nguồn của phần A ở trên |
+| `Vibe_AI_Labs_One_Pager_VI.pdf` · `_EN.pdf` · `_ZH.pdf` | Bản giới thiệu 2 trang: trang 1 tổng quan, trang 2 hai gói dịch vụ |
 | `Vibe_AI_Labs_Proposal_Template_VI.pdf` · `.docx` | Mẫu đề xuất dự án (bản PDF và bản sửa được) |
 
 ### `02_Brand-Build-Source/` — Nguồn dựng thương hiệu
@@ -330,7 +349,7 @@ VIBE AI LABS/
 | Mục | Mô tả |
 |---|---|
 | `Vibe AI Labs .docx` (+ `.bak`) | Hồ sơ thương hiệu 34 mục (tiếng Việt) và bản gốc |
-| `_tools/` | Script build bằng Python: `brandbuild/` (logo, brandkit, render), `dk/` (engine poster R1–R6, playbook, cheat sheet), `trace_data/`, `assets/`, `pdf_to_png.swift`, `setup.sh`, `requirements.txt` |
+| `_tools/` | Script build bằng Python: `brandbuild/` (logo, brandkit, render), `dk/` (engine poster R1–R6, playbook, cheat sheet), `profile_packages/` (chèn trang "Gói dịch vụ" vào Hồ sơ năng lực và One Pager), `service_posters/` (poster dịch vụ và gói dịch vụ), `trace_data/`, `assets/`, `pdf_to_png.swift`, `setup.sh`, `requirements.txt` |
 | `posts/` | Poster Facebook đã làm |
 | `Vibe_AI_Labs_Design_Team_Kit.zip` | Bản nén Design Team Kit (chỉ giữ trên máy) |
 | `CLAUDE.md` | Ghi chú làm việc |
@@ -379,10 +398,12 @@ Bản nén `02_Designer-Kit.zip` (81 MB) chỉ giữ trên máy, không đưa l�
 
 | File | Mô tả |
 |---|---|
-| `I. DỊCH VỤ MARKETING SỐ.png` | Infographic dịch vụ Marketing số |
-| `II. DỊCH VỤ TRÍ TUỆ NHÂN TẠO (AI) & TỰ ĐỘNG HÓA.png` | Infographic dịch vụ AI & Tự động hóa |
-| `III. THIẾT KẾ & SÁNG TẠO.png` | Infographic dịch vụ Thiết kế & Sáng tạo |
-| `dv1_marketing-so_4x5.png` · `dv2_ai-tu-dong-hoa_4x5.png` · `dv3_thiet-ke-sang-tao_1x1.png` | Bản cắt cho mạng xã hội |
+| `I. DỊCH VỤ MARKETING SỐ.png` · `II. DỊCH VỤ TRÍ TUỆ NHÂN TẠO (AI) & TỰ ĐỘNG HÓA.png` · `III. THIẾT KẾ & SÁNG TẠO.png` | Infographic ba nhóm dịch vụ, minh họa 3D |
+| `dv1_marketing-so_4x5.png` · `dv2_ai-tu-dong-hoa_4x5.png` · `dv3_thiet-ke-sang-tao_1x1.png` | Poster ba nhóm dịch vụ cho mạng xã hội, kiểu ô icon (2160 px) |
+| `goi0_hai-goi-dich-vu_1x1.png` | Poster tổng quan hai gói dịch vụ |
+| `goi1_khoi-dong_4x5.png` · `goi2_tang-toc_4x5.png` | Poster gói Khởi động và gói Tăng tốc, phạm vi theo ba trụ |
+
+Quy ước chung của cả 9 poster: logo ngang chính thức không kèm descriptor; tiêu đề, số và tên dịch vụ dùng Plus Jakarta Sans; dòng phụ, tagline và chân trang dùng Inter; tên nhiều dòng giãn đủ để dấu tiếng Việt không chạm dòng trên; chân trang thống nhất `VIBE AI LABS` · `MARKETING × AI × CREATIVE`. Cách dựng lại xem [Phần C](#build-lại-poster-dịch-vụ-và-gói-dịch-vụ).
 
 ## `05_Social-Covers/`
 
@@ -423,7 +444,7 @@ Khung skill "design brief" cho Claude (SKILL.md, script đọc PDF, thư mục b
 
 ## `07_Website/vibe-ai-labs/`
 
-**Submodule** → [`vibeailabs-tech/vibe-ai-labs-website`](https://github.com/vibeailabs-tech/vibe-ai-labs-website) (private). Next.js 16 qua vinext, Cloudflare Workers, D1 + Drizzle, 3 ngôn ngữ VI/EN/ZH. Live: https://vibe-ai-labs.vibeailabs.workers.dev. Brandkit dùng chung tại `02_Brandkit/01_General-Brandkit/`.
+**Submodule** → [`vibeailabs-tech/vibe-ai-labs-website`](https://github.com/vibeailabs-tech/vibe-ai-labs-website) (private). Next.js 16 qua vinext, Cloudflare Workers, D1 + Drizzle, 3 ngôn ngữ VI/EN/ZH. Trang chủ và trang Dịch vụ có hai gói Khởi động và Tăng tốc. Live: https://vibe-ai-labs.vibeailabs.workers.dev. Brandkit dùng chung tại `02_Brandkit/01_General-Brandkit/`.
 
 ---
 
@@ -461,6 +482,19 @@ bash _tools/setup.sh            # khôi phục script vào /tmp
 ```
 
 Máy cần Google Chrome (render SVG → PNG, HTML → PDF) và Python 3. Chi tiết trong `01_General/02_Brand-Build-Source/CLAUDE.md`.
+
+### Build lại poster dịch vụ và gói dịch vụ
+
+```bash
+cd "01_General/02_Brand-Build-Source/_tools/service_posters"
+python3 build_package_posters.py     # goi0 · goi1 · goi2 (dựng từ HTML)
+python3 retype_legacy_posters.py     # I. · II. · III. (dựng lại chữ và logo trên ảnh gốc)
+python3 loosen_label_lines.py        # dv1 · dv2 · dv3 (nới dòng, vẽ lại chân trang)
+```
+
+Cả ba script ghi thẳng vào `04_Services/`; thêm `--out DIR` để xuất thử ra thư mục khác. Hai script sau đọc ảnh gốc từ lịch sử git nên chạy lại được nhiều lần. Cần Google Chrome, Python 3 với Pillow, NumPy và OpenCV.
+
+Trang "Gói dịch vụ" của Hồ sơ năng lực và One Pager: `python3 _tools/profile_packages/build_packages.py --lang <vi|en|zh> [--onepager] [--write]` (yêu cầu PDF nguồn là bản gốc, xem `CLAUDE.md`).
 
 ### Website
 
