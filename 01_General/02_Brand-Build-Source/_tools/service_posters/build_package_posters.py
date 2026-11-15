@@ -41,7 +41,7 @@ body>*{{position:absolute}}
 .ribbon{{left:0;top:0;width:1080px;height:520px}}
 .logo{{left:44px;top:46px;width:334px}}
 .tag{{right:48px;top:38px;text-align:right;font:500 17px/27px 'Inter',Arial,sans-serif;letter-spacing:.3em;margin-right:-.3em;color:#6B7A99}}
-h1{{left:43px;font:800 var(--ts)/1.16 'Plus Jakarta Sans',Arial,sans-serif;letter-spacing:-.04em;text-transform:uppercase;color:#0B1026;white-space:nowrap}}
+h1{{left:43px;font:800 var(--ts)/1.24 'Plus Jakarta Sans',Arial,sans-serif;letter-spacing:-.04em;text-transform:uppercase;color:#0B1026;white-space:nowrap}}
 h1 em{{font-style:normal;display:block;width:max-content;background:linear-gradient(90deg,#2563FF 0%,#8B5CF6 100%);
   -webkit-background-clip:text;background-clip:text;color:transparent;padding:.14em .06em .1em 0;margin-top:-.14em}}
 .sub{{left:42px;right:42px;font:400 var(--ss)/1.35 'Inter',Arial,sans-serif;letter-spacing:-.005em;color:#5A6784}}
@@ -128,7 +128,7 @@ def overview_poster():
 
 POSTERS = {
     "goi0_hai-goi-dich-vu_1x1": (1080, overview_poster),
-    "goi1_khoi-dong_4x5": (1350, lambda: package_poster("Khởi động", "Dành cho doanh nghiệp mới bắt đầu.", [
+    "goi1_khoi-dong_4x5": (1350, lambda: package_poster("Khởi động", "Dành cho doanh nghiệp mới bắt đầu, muốn xây nền tảng vững chắc.", [
         ("Định vị, landing page,<br>kênh mạng xã hội, đo lường.", "strategy", "growth", "website"),
         ("Chatbot trả lời khách,<br>tự động hóa tác vụ đơn giản.", "chatbot", "ai", "automation"),
         ("Logo, nhận diện cơ bản, template,<br>ảnh sản phẩm bằng AI.", "brand", "design", "photo")])),

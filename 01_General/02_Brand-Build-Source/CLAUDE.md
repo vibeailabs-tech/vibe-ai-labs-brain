@@ -98,3 +98,6 @@ Cách sửa docx: giải nén (zip) → sửa `word/document.xml` bằng script 
 - Ba poster `goi0_hai-goi-dich-vu_1x1.png`, `goi1_khoi-dong_4x5.png`, `goi2_tang-toc_4x5.png` (2160 px) dựng theo phong cách bộ `dv1/dv2/dv3` (bộ gốc không có file nguồn; thông số đo từ PNG).
 - Script: `_tools/service_posters/build_package_posters.py` (HTML → Chrome headless 2x; `--out DIR` để xuất thử). Nội dung thẻ lấy từ `brief` trong `profile_packages/build_packages.py`.
 - Phong cách này dùng xanh ngọc `#10A58E` và hồng `#E11D74` (ngoài bảng màu lõi) và tagline "Turn Brands into Growth".
+- Ba poster gốc `I.` / `II.` / `III.` (PNG phẳng, không có nguồn) đã được dựng lại chữ bằng Plus Jakarta Sans + Inter và thay logo sóng cũ bằng logo chính thức: `_tools/service_posters/retype_legacy_posters.py` (xoá chữ cũ bằng inpaint, vẽ chữ mới khớp vị trí cũ; đọc ảnh gốc từ git commit `9d30642`). Minh hoạ 3D giữ nguyên.
+- Người dùng không thích dòng descriptor dưới logo trên poster: dùng logo ngang **không** descriptor, chữ căn giữa theo biểu tượng.
+- Tên dịch vụ nhiều dòng phải có giãn dòng đủ để dấu tiếng Việt không chạm dòng trên (line-height ≥ 1.3 cho chữ hoa Plus Jakarta Sans 800). `dv1/dv2/dv3` được nới dòng trực tiếp trên PNG bằng `_tools/service_posters/loosen_label_lines.py` (đọc ảnh gốc từ git `9d30642`); `I./II./III.` dùng `LABEL_LH` trong `retype_legacy_posters.py`.
