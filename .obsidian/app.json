@@ -1,0 +1,33 @@
+{
+  "alwaysUpdateLinks": true,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "wiki/inbox",
+  "attachmentFolderPath": "wiki/meta/attachments",
+  "showUnsupportedFiles": true,
+  "useMarkdownLinks": false,
+  "newLinkFormat": "relative",
+  "promptDelete": true,
+  "readableLineLength": true,
+  "strictLineBreaks": false,
+  "showLineNumber": false,
+  "spellcheck": true,
+  "propertiesInDocument": "visible",
+  "defaultViewMode": "source",
+  "livePreview": true,
+  "userIgnoreFilters": [
+    "node_modules/",
+    ".git/",
+    "dist/",
+    ".wrangler/",
+    ".vinext/",
+    ".next/",
+    ".venv/",
+    "venv/",
+    "__pycache__/",
+    "06_AI-Tools/01_AI-Agents/ai-marketing-automation-stack/",
+    "06_AI-Tools/03_Personal-Agents/agent-skills-working/skills-main/",
+    "working/vibe-ai-labs-working copy/brandkit",
+    "working/vibe-ai-labs-working copy/3. brief-design/brandkit",
+    "working/vibe-ai-labs-working copy/1. fb-writing"
+  ]
+}

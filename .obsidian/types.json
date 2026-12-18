@@ -1,0 +1,15 @@
+{
+  "types": {
+    "type": "text",
+    "status": "text",
+    "created": "date",
+    "updated": "date",
+    "tags": "tags",
+    "aliases": "aliases",
+    "entity_type": "text",
+    "source_type": "text",
+    "confidence": "text",
+    "complexity": "text",
+    "domain": "text"
+  }
+}

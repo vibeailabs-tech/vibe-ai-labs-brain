@@ -2,6 +2,12 @@
 .DS_Store
 Thumbs.db
 
+# Obsidian: giao diện máy cá nhân, không phải nội dung vault
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+.trash/
+
 # Secrets
 .env
 .env.*

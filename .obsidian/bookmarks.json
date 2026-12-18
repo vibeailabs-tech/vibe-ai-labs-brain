@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "type": "file",
+      "ctime": 1766030000000,
+      "path": "wiki/overview.md"
+    },
+    {
+      "type": "file",
+      "ctime": 1766030000001,
+      "path": "wiki/index.md"
+    },
+    {
+      "type": "file",
+      "ctime": 1766030000002,
+      "path": "wiki/hot.md"
+    },
+    {
+      "type": "file",
+      "ctime": 1766030000003,
+      "path": "wiki/meta/dashboard.base"
+    }
+  ]
+}

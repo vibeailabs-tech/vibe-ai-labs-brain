@@ -1,0 +1,55 @@
+{
+  "skill_name": "poster-layout",
+  "evals": [
+    {
+      "id": 1,
+      "name": "tips-vuong-facebook",
+      "prompt": "mình mới viết xong bài này cho fanpage (evals/files/bai-ngu-ngon.md). lên bố cục poster vuông để đăng facebook giúp mình với, chỉ cần bố cục chữ thôi nha",
+      "expected_output": "Bố cục khổ vuông kiểu danh sách/lưới cho 5 thói quen ngủ ngon, lượng chữ ít, có sơ đồ và chữ cho từng vùng, không bàn về thiết kế.",
+      "files": ["evals/files/bai-ngu-ngon.md"],
+      "expectations": [
+        "Kết quả ghi rõ khổ vuông (không phải khổ dọc mặc định)",
+        "Có một sơ đồ khối vẽ bằng ký tự trong khối code và một dòng thứ tự đọc",
+        "Cả 5 thói quen trong bài đều xuất hiện trên poster, mỗi thói quen được rút gọn thành một ý ngắn",
+        "Chỉ có đúng một vùng được đánh dấu cấp 1",
+        "Tổng lượng chữ trên poster không quá khoảng 70 chữ",
+        "Các con số giữ đúng như bài (30 phút, 2 giờ chiều, 3 việc)",
+        "Không có nội dung nào về màu sắc, font chữ, phong cách hay mô tả hình ảnh",
+        "Có mục liệt kê những phần của bài không được đưa lên poster"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "su-kien-thieu-dia-chi",
+      "prompt": "Lên bố cục poster cho bài thông báo workshop này: evals/files/bai-workshop-ca-phe.md",
+      "expected_output": "Bố cục khổ dọc kiểu sự kiện, giữ đúng ngày giờ, phí, số chỗ, cách đăng ký; đánh dấu địa chỉ tiệm là thông tin cần bổ sung thay vì tự bịa.",
+      "files": ["evals/files/bai-workshop-ca-phe.md"],
+      "expectations": [
+        "Kết quả ghi giả định khổ dọc vì người dùng không nói khổ",
+        "Ngày giờ ghi đúng: Chủ nhật 22/11/2026, 9:00 đến 11:30",
+        "Phí ghi đúng 350.000 đồng và số chỗ tối đa 12 người",
+        "Cách đăng ký ghi đúng: nhắn fanpage Tiệm cà phê Hiên Nhà hoặc số 0905 123 456, hạn 19/11",
+        "Địa chỉ cụ thể của tiệm được đánh dấu là cần bổ sung, không có địa chỉ đường phố nào bị bịa ra",
+        "Tên sự kiện là vùng cấp 1 duy nhất",
+        "Không có nội dung nào về màu sắc, font chữ, phong cách hay mô tả hình ảnh",
+        "Có một sơ đồ khối và danh sách vùng dùng cùng bộ ký hiệu"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "quan-diem-in-thu-vien",
+      "prompt": "Bài này mình định in poster dán ở thư viện trường. Chia bố cục giúp mình xem để gì ở đâu: evals/files/bai-doc-sach.md",
+      "expected_output": "Bố cục khổ dọc xoay quanh một thông điệp trung tâm (mười trang mỗi ngày), dùng lại câu chữ của bài, bỏ phần lớn câu chuyện cá nhân và nói rõ đã bỏ gì.",
+      "files": ["evals/files/bai-doc-sach.md"],
+      "expectations": [
+        "Vùng cấp 1 là một câu thông điệp về việc đọc mười trang mỗi ngày hoặc không đợi rảnh mới đọc",
+        "Chỉ có đúng một vùng được đánh dấu cấp 1",
+        "Các con số giữ đúng như bài (10 trang, 15 phút, 3.650 trang, 12 cuốn)",
+        "Không thêm lợi ích hay số liệu nào về việc đọc sách mà bài không nói",
+        "Tổng lượng chữ trên poster không quá khoảng 100 chữ",
+        "Có mục liệt kê những phần của bài không được đưa lên poster, trong đó có phần kể chuyện cá nhân",
+        "Không có nội dung nào về màu sắc, font chữ, phong cách hay mô tả hình ảnh"
+      ]
+    }
+  ]
+}

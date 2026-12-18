@@ -1,0 +1,25 @@
+filters:
+  and:
+    - file.inFolder("wiki/entities/")
+    - 'type == "entity"'
+
+properties:
+  entity_type:
+    displayName: "Loại thực thể"
+  role:
+    displayName: "Vai trò"
+  status:
+    displayName: "Trạng thái"
+
+views:
+  - type: table
+    name: "Thực thể"
+    order:
+      - file.name
+      - entity_type
+      - role
+      - status
+      - updated
+    groupBy:
+      property: entity_type
+      direction: ASC

@@ -1,0 +1,39 @@
+filters:
+  and:
+    - file.inFolder("wiki/")
+    - not:
+        - file.inFolder("wiki/meta")
+        - file.inFolder("wiki/inbox")
+        - file.inFolder("wiki/journal")
+
+formulas:
+  age: '(now() - file.ctime).days.round(0)'
+
+properties:
+  formula.age:
+    displayName: "Số ngày"
+  status:
+    displayName: "Trạng thái"
+  type:
+    displayName: "Loại"
+  updated:
+    displayName: "Cập nhật"
+
+views:
+  - type: table
+    name: "Trang trong bộ não"
+    order:
+      - file.name
+      - type
+      - status
+      - updated
+      - formula.age
+    groupBy:
+      property: type
+      direction: ASC
+  - type: cards
+    name: "Thẻ"
+    order:
+      - file.name
+      - type
+      - status

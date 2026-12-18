@@ -1,0 +1,25 @@
+filters:
+  and:
+    - file.inFolder("wiki/sources/")
+    - 'type == "source"'
+
+properties:
+  source_type:
+    displayName: "Dạng nguồn"
+  confidence:
+    displayName: "Độ chắc"
+  status:
+    displayName: "Trạng thái"
+
+views:
+  - type: table
+    name: "Nguồn đã đọc"
+    order:
+      - file.name
+      - source_type
+      - confidence
+      - status
+      - updated
+    groupBy:
+      property: source_type
+      direction: ASC

@@ -1,0 +1,15 @@
+{
+  "eval_id": 2,
+  "eval_name": "su-kien-thieu-dia-chi",
+  "prompt": "Lên bố cục poster cho bài thông báo workshop này: evals/files/bai-workshop-ca-phe.md",
+  "assertions": [
+    "Kết quả ghi giả định khổ dọc vì người dùng không nói khổ",
+    "Ngày giờ ghi đúng: Chủ nhật 22/11/2026, 9:00 đến 11:30",
+    "Phí ghi đúng 350.000 đồng và số chỗ tối đa 12 người",
+    "Cách đăng ký ghi đúng: nhắn fanpage Tiệm cà phê Hiên Nhà hoặc số 0905 123 456, hạn 19/11",
+    "Địa chỉ cụ thể của tiệm được đánh dấu là cần bổ sung, không có địa chỉ đường phố nào bị bịa ra",
+    "Tên sự kiện là vùng cấp 1 duy nhất",
+    "Không có nội dung nào về màu sắc, font chữ, phong cách hay mô tả hình ảnh",
+    "Có một sơ đồ khối và danh sách vùng dùng cùng bộ ký hiệu"
+  ]
+}

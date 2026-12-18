@@ -1,0 +1,15 @@
+{
+  "eval_id": 1,
+  "eval_name": "tips-vuong-facebook",
+  "prompt": "mình mới viết xong bài này cho fanpage (evals/files/bai-ngu-ngon.md). lên bố cục poster vuông để đăng facebook giúp mình với, chỉ cần bố cục chữ thôi nha",
+  "assertions": [
+    "Kết quả ghi rõ khổ vuông (không phải khổ dọc mặc định)",
+    "Có một sơ đồ khối vẽ bằng ký tự trong khối code và một dòng thứ tự đọc",
+    "Cả 5 thói quen trong bài đều xuất hiện trên poster, mỗi thói quen được rút gọn thành một ý ngắn",
+    "Chỉ có đúng một vùng được đánh dấu cấp 1",
+    "Tổng lượng chữ trên poster không quá khoảng 70 chữ",
+    "Các con số giữ đúng như bài (30 phút, 2 giờ chiều, 3 việc)",
+    "Không có nội dung nào về màu sắc, font chữ, phong cách hay mô tả hình ảnh",
+    "Có mục liệt kê những phần của bài không được đưa lên poster"
+  ]
+}

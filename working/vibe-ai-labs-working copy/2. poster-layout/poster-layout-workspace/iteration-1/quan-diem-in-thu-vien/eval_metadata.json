@@ -1,0 +1,14 @@
+{
+  "eval_id": 3,
+  "eval_name": "quan-diem-in-thu-vien",
+  "prompt": "Bài này mình định in poster dán ở thư viện trường. Chia bố cục giúp mình xem để gì ở đâu: evals/files/bai-doc-sach.md",
+  "assertions": [
+    "Vùng cấp 1 là một câu thông điệp về việc đọc mười trang mỗi ngày hoặc không đợi rảnh mới đọc",
+    "Chỉ có đúng một vùng được đánh dấu cấp 1",
+    "Các con số giữ đúng như bài (10 trang, 15 phút, 3.650 trang, 12 cuốn)",
+    "Không thêm lợi ích hay số liệu nào về việc đọc sách mà bài không nói",
+    "Tổng lượng chữ trên poster không quá khoảng 100 chữ",
+    "Có mục liệt kê những phần của bài không được đưa lên poster, trong đó có phần kể chuyện cá nhân",
+    "Không có nội dung nào về màu sắc, font chữ, phong cách hay mô tả hình ảnh"
+  ]
+}
